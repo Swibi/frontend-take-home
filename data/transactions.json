@@ -1,0 +1,1836 @@
+{
+  "acc-001": [
+    {
+      "id": "txn-1001",
+      "date": "2026-05-15",
+      "description": "Dividend SEB A",
+      "amount": 7400,
+      "currency": "SEK",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-11150",
+      "date": "2026-05-14",
+      "description": "Buy SEB A",
+      "amount": -13281.91,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11109",
+      "date": "2026-05-13",
+      "description": "Sell Atlas Copco A",
+      "amount": 8918.63,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11209",
+      "date": "2026-05-12",
+      "description": "Buy Atlas Copco A",
+      "amount": -74720.19,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11127",
+      "date": "2026-05-12",
+      "description": "Dividend Volvo B",
+      "amount": 8334.96,
+      "currency": "SEK",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-1002",
+      "date": "2026-05-12",
+      "description": "Buy Atlas Copco A",
+      "amount": -51200,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11144",
+      "date": "2026-05-10",
+      "description": "Buy SEB A",
+      "amount": -38911.99,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11183",
+      "date": "2026-05-06",
+      "description": "Sell SEB A",
+      "amount": 8793.28,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-1003",
+      "date": "2026-05-06",
+      "description": "Management fee",
+      "amount": -1250,
+      "currency": "SEK",
+      "type": "fee"
+    },
+    {
+      "id": "txn-11159",
+      "date": "2026-05-05",
+      "description": "Buy Atlas Copco A",
+      "amount": -74866.86,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11167",
+      "date": "2026-05-03",
+      "description": "Buy SEB A",
+      "amount": -46473.25,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11117",
+      "date": "2026-05-02",
+      "description": "Cash withdrawal",
+      "amount": -60929.59,
+      "currency": "SEK",
+      "type": "cash"
+    },
+    {
+      "id": "txn-11154",
+      "date": "2026-05-01",
+      "description": "Dividend Volvo B",
+      "amount": 5396.25,
+      "currency": "SEK",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-11186",
+      "date": "2026-04-29",
+      "description": "Buy Volvo B",
+      "amount": -69303.37,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11161",
+      "date": "2026-04-28",
+      "description": "Buy Volvo B",
+      "amount": -38141.96,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11143",
+      "date": "2026-04-26",
+      "description": "Interest payment",
+      "amount": 543.81,
+      "currency": "SEK",
+      "type": "interest"
+    },
+    {
+      "id": "txn-11145",
+      "date": "2026-04-24",
+      "description": "Dividend Volvo B",
+      "amount": 7189.62,
+      "currency": "SEK",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-11158",
+      "date": "2026-04-22",
+      "description": "Buy Volvo B",
+      "amount": -27659.89,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11116",
+      "date": "2026-04-21",
+      "description": "Buy SEB A",
+      "amount": -72341.01,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11171",
+      "date": "2026-04-17",
+      "description": "Buy Atlas Copco A",
+      "amount": -22762.78,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11176",
+      "date": "2026-04-16",
+      "description": "Cash withdrawal",
+      "amount": -136973.01,
+      "currency": "SEK",
+      "type": "cash"
+    },
+    {
+      "id": "txn-11132",
+      "date": "2026-04-15",
+      "description": "Sell SEB A",
+      "amount": 55102.13,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11125",
+      "date": "2026-04-15",
+      "description": "Dividend Atlas Copco A",
+      "amount": 1416.78,
+      "currency": "SEK",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-11160",
+      "date": "2026-04-14",
+      "description": "FX fee",
+      "amount": -1112.43,
+      "currency": "SEK",
+      "type": "fee"
+    },
+    {
+      "id": "txn-11118",
+      "date": "2026-04-14",
+      "description": "Dividend SEB A",
+      "amount": 5001.86,
+      "currency": "SEK",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-11191",
+      "date": "2026-04-11",
+      "description": "Interest payment",
+      "amount": 142.41,
+      "currency": "SEK",
+      "type": "interest"
+    },
+    {
+      "id": "txn-11174",
+      "date": "2026-04-11",
+      "description": "Custody fee",
+      "amount": -749.89,
+      "currency": "SEK",
+      "type": "fee"
+    },
+    {
+      "id": "txn-11115",
+      "date": "2026-04-11",
+      "description": "Sell Volvo B",
+      "amount": 42567.08,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11206",
+      "date": "2026-04-08",
+      "description": "Sell Volvo B",
+      "amount": 29288.04,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11140",
+      "date": "2026-04-07",
+      "description": "Sell SEB A",
+      "amount": 77283.06,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11123",
+      "date": "2026-04-06",
+      "description": "Buy Volvo B",
+      "amount": -56836.78,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11164",
+      "date": "2026-04-05",
+      "description": "Dividend Atlas Copco A",
+      "amount": 568.06,
+      "currency": "SEK",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-11190",
+      "date": "2026-04-04",
+      "description": "Dividend Volvo B",
+      "amount": 6510.19,
+      "currency": "SEK",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-11156",
+      "date": "2026-04-04",
+      "description": "Sell Volvo B",
+      "amount": 82622.68,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11131",
+      "date": "2026-04-04",
+      "description": "Sell SEB A",
+      "amount": 13386.31,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11134",
+      "date": "2026-04-03",
+      "description": "Buy SEB A",
+      "amount": -45827.81,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11177",
+      "date": "2026-04-02",
+      "description": "Buy Volvo B",
+      "amount": -72434.15,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11126",
+      "date": "2026-04-02",
+      "description": "Buy Atlas Copco A",
+      "amount": -40077.55,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11146",
+      "date": "2026-03-31",
+      "description": "Cash deposit",
+      "amount": 94989.2,
+      "currency": "SEK",
+      "type": "cash"
+    },
+    {
+      "id": "txn-11192",
+      "date": "2026-03-26",
+      "description": "Sell SEB A",
+      "amount": 64570.47,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11179",
+      "date": "2026-03-26",
+      "description": "Sell Atlas Copco A",
+      "amount": 33913.57,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11187",
+      "date": "2026-03-22",
+      "description": "Cash deposit",
+      "amount": 39456.41,
+      "currency": "SEK",
+      "type": "cash"
+    },
+    {
+      "id": "txn-11200",
+      "date": "2026-03-19",
+      "description": "Accrued interest",
+      "amount": 1006.41,
+      "currency": "SEK",
+      "type": "interest"
+    },
+    {
+      "id": "txn-11195",
+      "date": "2026-03-17",
+      "description": "Dividend Volvo B",
+      "amount": 9036.62,
+      "currency": "SEK",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-11101",
+      "date": "2026-03-17",
+      "description": "Cash deposit",
+      "amount": 214723.87,
+      "currency": "SEK",
+      "type": "cash"
+    },
+    {
+      "id": "txn-11155",
+      "date": "2026-03-16",
+      "description": "Dividend SEB A",
+      "amount": 4785.47,
+      "currency": "SEK",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-11197",
+      "date": "2026-03-15",
+      "description": "Buy Volvo B",
+      "amount": -87971.65,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11130",
+      "date": "2026-03-13",
+      "description": "Buy Volvo B",
+      "amount": -32273.41,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11141",
+      "date": "2026-03-11",
+      "description": "Sell Volvo B",
+      "amount": 30832.69,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11121",
+      "date": "2026-03-11",
+      "description": "Platform fee",
+      "amount": -1886.27,
+      "currency": "SEK",
+      "type": "fee"
+    },
+    {
+      "id": "txn-11110",
+      "date": "2026-03-09",
+      "description": "Dividend SEB A",
+      "amount": 11418.2,
+      "currency": "SEK",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-11102",
+      "date": "2026-03-09",
+      "description": "Buy Atlas Copco A",
+      "amount": -82192.53,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11106",
+      "date": "2026-03-01",
+      "description": "FX fee",
+      "amount": -1154.28,
+      "currency": "SEK",
+      "type": "fee"
+    },
+    {
+      "id": "txn-11103",
+      "date": "2026-02-24",
+      "description": "FX fee",
+      "amount": -787.55,
+      "currency": "SEK",
+      "type": "fee"
+    },
+    {
+      "id": "txn-11194",
+      "date": "2026-02-22",
+      "description": "Buy SEB A",
+      "amount": -60560.79,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11138",
+      "date": "2026-02-18",
+      "description": "Sell Volvo B",
+      "amount": 43017.16,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11104",
+      "date": "2026-02-18",
+      "description": "FX fee",
+      "amount": -176.62,
+      "currency": "SEK",
+      "type": "fee"
+    },
+    {
+      "id": "txn-11157",
+      "date": "2026-02-13",
+      "description": "Buy Atlas Copco A",
+      "amount": -46726.88,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11111",
+      "date": "2026-02-13",
+      "description": "Sell Atlas Copco A",
+      "amount": 41794.05,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11196",
+      "date": "2026-02-12",
+      "description": "Sell SEB A",
+      "amount": 23556.79,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11182",
+      "date": "2026-02-12",
+      "description": "Management fee",
+      "amount": -1137.78,
+      "currency": "SEK",
+      "type": "fee"
+    },
+    {
+      "id": "txn-11208",
+      "date": "2026-02-10",
+      "description": "Buy Atlas Copco A",
+      "amount": -28395.74,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11163",
+      "date": "2026-02-10",
+      "description": "Cash deposit",
+      "amount": 197791.45,
+      "currency": "SEK",
+      "type": "cash"
+    },
+    {
+      "id": "txn-11205",
+      "date": "2026-02-08",
+      "description": "Dividend SEB A",
+      "amount": 11669.54,
+      "currency": "SEK",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-11149",
+      "date": "2026-02-06",
+      "description": "Advisory fee",
+      "amount": -1545.47,
+      "currency": "SEK",
+      "type": "fee"
+    },
+    {
+      "id": "txn-11172",
+      "date": "2026-02-05",
+      "description": "Dividend SEB A",
+      "amount": 4117.01,
+      "currency": "SEK",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-11136",
+      "date": "2026-02-02",
+      "description": "Advisory fee",
+      "amount": -1896.58,
+      "currency": "SEK",
+      "type": "fee"
+    },
+    {
+      "id": "txn-11128",
+      "date": "2026-02-02",
+      "description": "Dividend Volvo B",
+      "amount": 2901.28,
+      "currency": "SEK",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-11113",
+      "date": "2026-02-02",
+      "description": "Buy Volvo B",
+      "amount": -57783.63,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11107",
+      "date": "2026-01-31",
+      "description": "Advisory fee",
+      "amount": -486.68,
+      "currency": "SEK",
+      "type": "fee"
+    },
+    {
+      "id": "txn-11173",
+      "date": "2026-01-29",
+      "description": "Buy SEB A",
+      "amount": -56968.63,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11185",
+      "date": "2026-01-28",
+      "description": "Buy Atlas Copco A",
+      "amount": -8806.8,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11153",
+      "date": "2026-01-28",
+      "description": "Cash withdrawal",
+      "amount": -13024.24,
+      "currency": "SEK",
+      "type": "cash"
+    },
+    {
+      "id": "txn-11202",
+      "date": "2026-01-25",
+      "description": "Dividend Atlas Copco A",
+      "amount": 11972.52,
+      "currency": "SEK",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-11170",
+      "date": "2026-01-24",
+      "description": "Sell SEB A",
+      "amount": 47608.14,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11165",
+      "date": "2026-01-24",
+      "description": "Dividend SEB A",
+      "amount": 2708.65,
+      "currency": "SEK",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-11168",
+      "date": "2026-01-17",
+      "description": "Sell Volvo B",
+      "amount": 63239.55,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11198",
+      "date": "2026-01-15",
+      "description": "Sell Volvo B",
+      "amount": 84058.47,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11189",
+      "date": "2026-01-15",
+      "description": "Cash withdrawal",
+      "amount": -35968.67,
+      "currency": "SEK",
+      "type": "cash"
+    },
+    {
+      "id": "txn-11112",
+      "date": "2026-01-15",
+      "description": "Cash withdrawal",
+      "amount": -25788.13,
+      "currency": "SEK",
+      "type": "cash"
+    },
+    {
+      "id": "txn-11100",
+      "date": "2026-01-14",
+      "description": "Buy Atlas Copco A",
+      "amount": -80890.11,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11203",
+      "date": "2026-01-12",
+      "description": "Cash deposit",
+      "amount": 63241.36,
+      "currency": "SEK",
+      "type": "cash"
+    },
+    {
+      "id": "txn-11137",
+      "date": "2026-01-12",
+      "description": "Buy Atlas Copco A",
+      "amount": -23863.89,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11175",
+      "date": "2026-01-11",
+      "description": "Buy Atlas Copco A",
+      "amount": -37767.75,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11147",
+      "date": "2026-01-10",
+      "description": "Sell Atlas Copco A",
+      "amount": 58825.6,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11169",
+      "date": "2026-01-08",
+      "description": "Dividend SEB A",
+      "amount": 10999.01,
+      "currency": "SEK",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-11162",
+      "date": "2026-01-08",
+      "description": "Sell Atlas Copco A",
+      "amount": 60917.4,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11181",
+      "date": "2026-01-07",
+      "description": "Dividend SEB A",
+      "amount": 6089.55,
+      "currency": "SEK",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-11124",
+      "date": "2026-01-05",
+      "description": "Buy Volvo B",
+      "amount": -58355.85,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11148",
+      "date": "2026-01-04",
+      "description": "Buy Atlas Copco A",
+      "amount": -18275.82,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11193",
+      "date": "2026-01-01",
+      "description": "Buy Atlas Copco A",
+      "amount": -57604.31,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11166",
+      "date": "2026-01-01",
+      "description": "Buy Volvo B",
+      "amount": -24736.17,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11152",
+      "date": "2026-01-01",
+      "description": "Buy Volvo B",
+      "amount": -10674.46,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11139",
+      "date": "2026-01-01",
+      "description": "Dividend Volvo B",
+      "amount": 2720.52,
+      "currency": "SEK",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-11135",
+      "date": "2025-12-29",
+      "description": "Buy Atlas Copco A",
+      "amount": -57390.81,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11201",
+      "date": "2025-12-28",
+      "description": "Buy Atlas Copco A",
+      "amount": -48905.83,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11199",
+      "date": "2025-12-26",
+      "description": "Dividend Atlas Copco A",
+      "amount": 7841.17,
+      "currency": "SEK",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-11178",
+      "date": "2025-12-25",
+      "description": "Sell Atlas Copco A",
+      "amount": 88541.09,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11180",
+      "date": "2025-12-13",
+      "description": "Sell Atlas Copco A",
+      "amount": 76494.06,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11129",
+      "date": "2025-12-12",
+      "description": "Buy Atlas Copco A",
+      "amount": -58810.41,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11204",
+      "date": "2025-12-10",
+      "description": "Buy Atlas Copco A",
+      "amount": -71222.19,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11133",
+      "date": "2025-12-10",
+      "description": "Buy Atlas Copco A",
+      "amount": -36394.32,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11122",
+      "date": "2025-12-10",
+      "description": "Sell Volvo B",
+      "amount": 25856.15,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11184",
+      "date": "2025-12-09",
+      "description": "Dividend SEB A",
+      "amount": 10358.98,
+      "currency": "SEK",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-11151",
+      "date": "2025-12-09",
+      "description": "Cash withdrawal",
+      "amount": -18399.85,
+      "currency": "SEK",
+      "type": "cash"
+    },
+    {
+      "id": "txn-11142",
+      "date": "2025-12-09",
+      "description": "Buy Atlas Copco A",
+      "amount": -76496.69,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11120",
+      "date": "2025-12-08",
+      "description": "Dividend SEB A",
+      "amount": 8770.48,
+      "currency": "SEK",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-11114",
+      "date": "2025-12-08",
+      "description": "Buy Volvo B",
+      "amount": -68029.94,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11207",
+      "date": "2025-12-03",
+      "description": "Buy Atlas Copco A",
+      "amount": -13471.3,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11108",
+      "date": "2025-11-28",
+      "description": "Sell Volvo B",
+      "amount": 41650.75,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11105",
+      "date": "2025-11-27",
+      "description": "Sell Atlas Copco A",
+      "amount": 50037.8,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-11119",
+      "date": "2025-11-24",
+      "description": "Cash deposit",
+      "amount": 239252.78,
+      "currency": "SEK",
+      "type": "cash"
+    },
+    {
+      "id": "txn-11188",
+      "date": "2025-11-18",
+      "description": "Management fee",
+      "amount": -613.57,
+      "currency": "SEK",
+      "type": "fee"
+    }
+  ],
+  "acc-002": [
+    {
+      "id": "txn-2001",
+      "date": "2026-05-17",
+      "description": "Interest payment",
+      "amount": 420,
+      "currency": "SEK",
+      "type": "interest"
+    }
+  ],
+  "acc-003": [
+    {
+      "id": "txn-3001",
+      "date": "2026-05-14",
+      "description": "Buy NVIDIA Corp.",
+      "amount": -18900,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33208",
+      "date": "2026-05-13",
+      "description": "Sell NVIDIA Corp.",
+      "amount": 9834.43,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33205",
+      "date": "2026-05-12",
+      "description": "Buy Microsoft Corp.",
+      "amount": -11792.23,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33148",
+      "date": "2026-05-12",
+      "description": "Buy NVIDIA Corp.",
+      "amount": -9396.36,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33114",
+      "date": "2026-05-10",
+      "description": "Sell NVIDIA Corp.",
+      "amount": 16508.51,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-3002",
+      "date": "2026-05-10",
+      "description": "Dividend Apple Inc.",
+      "amount": 118,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33124",
+      "date": "2026-05-09",
+      "description": "Cash deposit",
+      "amount": 29165.57,
+      "currency": "USD",
+      "type": "cash"
+    },
+    {
+      "id": "txn-33207",
+      "date": "2026-05-05",
+      "description": "Buy Microsoft Corp.",
+      "amount": -3269.21,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33189",
+      "date": "2026-05-05",
+      "description": "Interest payment",
+      "amount": 87.73,
+      "currency": "USD",
+      "type": "interest"
+    },
+    {
+      "id": "txn-33131",
+      "date": "2026-05-04",
+      "description": "Dividend Microsoft Corp.",
+      "amount": 415.21,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33175",
+      "date": "2026-05-03",
+      "description": "Sell NVIDIA Corp.",
+      "amount": 9518.12,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33108",
+      "date": "2026-05-02",
+      "description": "Sell NVIDIA Corp.",
+      "amount": 5280.65,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33156",
+      "date": "2026-04-30",
+      "description": "Dividend Apple Inc.",
+      "amount": 1144.16,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33140",
+      "date": "2026-04-30",
+      "description": "Sell Microsoft Corp.",
+      "amount": 13448.31,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33171",
+      "date": "2026-04-28",
+      "description": "Sell Microsoft Corp.",
+      "amount": 11236.76,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33126",
+      "date": "2026-04-23",
+      "description": "Buy NVIDIA Corp.",
+      "amount": -9591.5,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33119",
+      "date": "2026-04-23",
+      "description": "Dividend Microsoft Corp.",
+      "amount": 343.74,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33129",
+      "date": "2026-04-16",
+      "description": "Money market interest",
+      "amount": 70.97,
+      "currency": "USD",
+      "type": "interest"
+    },
+    {
+      "id": "txn-33117",
+      "date": "2026-04-13",
+      "description": "Dividend Microsoft Corp.",
+      "amount": 1173.64,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33145",
+      "date": "2026-04-11",
+      "description": "Buy Apple Inc.",
+      "amount": -16238.04,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33191",
+      "date": "2026-04-10",
+      "description": "Buy Apple Inc.",
+      "amount": -3813.8,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33107",
+      "date": "2026-04-10",
+      "description": "Sell Apple Inc.",
+      "amount": 12979.33,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33146",
+      "date": "2026-04-05",
+      "description": "Dividend NVIDIA Corp.",
+      "amount": 292.89,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33154",
+      "date": "2026-04-04",
+      "description": "Sell Microsoft Corp.",
+      "amount": 9242.37,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33166",
+      "date": "2026-04-03",
+      "description": "Buy Apple Inc.",
+      "amount": -4104.34,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33147",
+      "date": "2026-04-01",
+      "description": "Dividend Apple Inc.",
+      "amount": 395.99,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33127",
+      "date": "2026-03-29",
+      "description": "Accrued interest",
+      "amount": 63.83,
+      "currency": "USD",
+      "type": "interest"
+    },
+    {
+      "id": "txn-33209",
+      "date": "2026-03-27",
+      "description": "FX fee",
+      "amount": -199.56,
+      "currency": "USD",
+      "type": "fee"
+    },
+    {
+      "id": "txn-33120",
+      "date": "2026-03-27",
+      "description": "Buy NVIDIA Corp.",
+      "amount": -7899.47,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33187",
+      "date": "2026-03-25",
+      "description": "Cash deposit",
+      "amount": 17948.86,
+      "currency": "USD",
+      "type": "cash"
+    },
+    {
+      "id": "txn-33195",
+      "date": "2026-03-24",
+      "description": "Dividend Apple Inc.",
+      "amount": 597.21,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33111",
+      "date": "2026-03-21",
+      "description": "Sell Microsoft Corp.",
+      "amount": 3025.46,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33115",
+      "date": "2026-03-19",
+      "description": "Sell Microsoft Corp.",
+      "amount": 12603.82,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33165",
+      "date": "2026-03-18",
+      "description": "Cash withdrawal",
+      "amount": -4882.46,
+      "currency": "USD",
+      "type": "cash"
+    },
+    {
+      "id": "txn-33197",
+      "date": "2026-03-17",
+      "description": "Dividend NVIDIA Corp.",
+      "amount": 440.81,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33180",
+      "date": "2026-03-17",
+      "description": "Management fee",
+      "amount": -31.54,
+      "currency": "USD",
+      "type": "fee"
+    },
+    {
+      "id": "txn-33176",
+      "date": "2026-03-17",
+      "description": "Dividend Microsoft Corp.",
+      "amount": 203.18,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33203",
+      "date": "2026-03-13",
+      "description": "Management fee",
+      "amount": -54.79,
+      "currency": "USD",
+      "type": "fee"
+    },
+    {
+      "id": "txn-33158",
+      "date": "2026-03-11",
+      "description": "Cash deposit",
+      "amount": 28876.89,
+      "currency": "USD",
+      "type": "cash"
+    },
+    {
+      "id": "txn-33151",
+      "date": "2026-03-11",
+      "description": "Buy NVIDIA Corp.",
+      "amount": -2558.94,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33133",
+      "date": "2026-03-08",
+      "description": "Advisory fee",
+      "amount": -168.09,
+      "currency": "USD",
+      "type": "fee"
+    },
+    {
+      "id": "txn-33204",
+      "date": "2026-03-05",
+      "description": "Sell NVIDIA Corp.",
+      "amount": 3213.36,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33100",
+      "date": "2026-03-04",
+      "description": "Buy Apple Inc.",
+      "amount": -2006.71,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33162",
+      "date": "2026-03-03",
+      "description": "Dividend NVIDIA Corp.",
+      "amount": 892.5,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33190",
+      "date": "2026-03-01",
+      "description": "Buy NVIDIA Corp.",
+      "amount": -9970.17,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33192",
+      "date": "2026-02-26",
+      "description": "Accrued interest",
+      "amount": 185.45,
+      "currency": "USD",
+      "type": "interest"
+    },
+    {
+      "id": "txn-33121",
+      "date": "2026-02-26",
+      "description": "Dividend Apple Inc.",
+      "amount": 236.39,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33185",
+      "date": "2026-02-24",
+      "description": "Buy NVIDIA Corp.",
+      "amount": -10357.9,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33143",
+      "date": "2026-02-23",
+      "description": "Cash withdrawal",
+      "amount": -19957.03,
+      "currency": "USD",
+      "type": "cash"
+    },
+    {
+      "id": "txn-33104",
+      "date": "2026-02-23",
+      "description": "Buy NVIDIA Corp.",
+      "amount": -6468.58,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33159",
+      "date": "2026-02-22",
+      "description": "Buy NVIDIA Corp.",
+      "amount": -16376.46,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33137",
+      "date": "2026-02-22",
+      "description": "Dividend Microsoft Corp.",
+      "amount": 1265.93,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33201",
+      "date": "2026-02-21",
+      "description": "Buy NVIDIA Corp.",
+      "amount": -13622.27,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33153",
+      "date": "2026-02-21",
+      "description": "Buy Microsoft Corp.",
+      "amount": -19337.25,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33179",
+      "date": "2026-02-19",
+      "description": "FX fee",
+      "amount": -64.66,
+      "currency": "USD",
+      "type": "fee"
+    },
+    {
+      "id": "txn-33174",
+      "date": "2026-02-15",
+      "description": "FX fee",
+      "amount": -52.44,
+      "currency": "USD",
+      "type": "fee"
+    },
+    {
+      "id": "txn-33167",
+      "date": "2026-02-15",
+      "description": "Sell Apple Inc.",
+      "amount": 8094.81,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33163",
+      "date": "2026-02-15",
+      "description": "Buy Microsoft Corp.",
+      "amount": -1821.03,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33122",
+      "date": "2026-02-12",
+      "description": "Buy NVIDIA Corp.",
+      "amount": -2040.06,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33170",
+      "date": "2026-02-09",
+      "description": "Accrued interest",
+      "amount": 157.84,
+      "currency": "USD",
+      "type": "interest"
+    },
+    {
+      "id": "txn-33142",
+      "date": "2026-02-09",
+      "description": "Sell NVIDIA Corp.",
+      "amount": 12987.47,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33206",
+      "date": "2026-02-06",
+      "description": "Cash withdrawal",
+      "amount": -23091.58,
+      "currency": "USD",
+      "type": "cash"
+    },
+    {
+      "id": "txn-33196",
+      "date": "2026-02-05",
+      "description": "Dividend Apple Inc.",
+      "amount": 1145.99,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33149",
+      "date": "2026-02-03",
+      "description": "Management fee",
+      "amount": -240.14,
+      "currency": "USD",
+      "type": "fee"
+    },
+    {
+      "id": "txn-33135",
+      "date": "2026-02-03",
+      "description": "Sell NVIDIA Corp.",
+      "amount": 11928.8,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33172",
+      "date": "2026-02-01",
+      "description": "Interest payment",
+      "amount": 172.1,
+      "currency": "USD",
+      "type": "interest"
+    },
+    {
+      "id": "txn-33150",
+      "date": "2026-01-31",
+      "description": "Buy Microsoft Corp.",
+      "amount": -3386.16,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33173",
+      "date": "2026-01-29",
+      "description": "Buy Apple Inc.",
+      "amount": -10542.23,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33155",
+      "date": "2026-01-28",
+      "description": "Sell Apple Inc.",
+      "amount": 3279.45,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33200",
+      "date": "2026-01-26",
+      "description": "Sell Apple Inc.",
+      "amount": 16395.29,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33188",
+      "date": "2026-01-24",
+      "description": "Dividend NVIDIA Corp.",
+      "amount": 884.88,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33105",
+      "date": "2026-01-17",
+      "description": "Interest payment",
+      "amount": 31.72,
+      "currency": "USD",
+      "type": "interest"
+    },
+    {
+      "id": "txn-33160",
+      "date": "2026-01-16",
+      "description": "Buy NVIDIA Corp.",
+      "amount": -3069.43,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33202",
+      "date": "2026-01-14",
+      "description": "Buy Apple Inc.",
+      "amount": -21118.03,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33182",
+      "date": "2026-01-12",
+      "description": "Buy Microsoft Corp.",
+      "amount": -13892.39,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33152",
+      "date": "2026-01-09",
+      "description": "Buy Microsoft Corp.",
+      "amount": -5441.69,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33141",
+      "date": "2026-01-09",
+      "description": "Buy NVIDIA Corp.",
+      "amount": -21817.55,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33193",
+      "date": "2026-01-07",
+      "description": "Dividend NVIDIA Corp.",
+      "amount": 1172.83,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33169",
+      "date": "2026-01-07",
+      "description": "Cash deposit",
+      "amount": 34962.37,
+      "currency": "USD",
+      "type": "cash"
+    },
+    {
+      "id": "txn-33184",
+      "date": "2026-01-03",
+      "description": "Dividend Apple Inc.",
+      "amount": 213.98,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33123",
+      "date": "2026-01-03",
+      "description": "Buy Microsoft Corp.",
+      "amount": -6811.44,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33134",
+      "date": "2026-01-02",
+      "description": "Cash withdrawal",
+      "amount": -23290.71,
+      "currency": "USD",
+      "type": "cash"
+    },
+    {
+      "id": "txn-33125",
+      "date": "2026-01-01",
+      "description": "Buy Apple Inc.",
+      "amount": -6345.18,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33132",
+      "date": "2025-12-29",
+      "description": "Management fee",
+      "amount": -137.48,
+      "currency": "USD",
+      "type": "fee"
+    },
+    {
+      "id": "txn-33139",
+      "date": "2025-12-27",
+      "description": "Dividend Apple Inc.",
+      "amount": 361.08,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33168",
+      "date": "2025-12-26",
+      "description": "Buy Microsoft Corp.",
+      "amount": -7070.14,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33186",
+      "date": "2025-12-24",
+      "description": "Sell NVIDIA Corp.",
+      "amount": 11284.57,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33178",
+      "date": "2025-12-21",
+      "description": "Sell Apple Inc.",
+      "amount": 13234.94,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33116",
+      "date": "2025-12-20",
+      "description": "Dividend Apple Inc.",
+      "amount": 226.67,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33161",
+      "date": "2025-12-16",
+      "description": "Dividend NVIDIA Corp.",
+      "amount": 1307.36,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33183",
+      "date": "2025-12-13",
+      "description": "Management fee",
+      "amount": -258.69,
+      "currency": "USD",
+      "type": "fee"
+    },
+    {
+      "id": "txn-33106",
+      "date": "2025-12-12",
+      "description": "Dividend Apple Inc.",
+      "amount": 605.09,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33199",
+      "date": "2025-12-11",
+      "description": "Sell Apple Inc.",
+      "amount": 20240.7,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33136",
+      "date": "2025-12-08",
+      "description": "Sell Microsoft Corp.",
+      "amount": 1911.68,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33194",
+      "date": "2025-12-07",
+      "description": "Advisory fee",
+      "amount": -52.18,
+      "currency": "USD",
+      "type": "fee"
+    },
+    {
+      "id": "txn-33164",
+      "date": "2025-12-06",
+      "description": "Dividend NVIDIA Corp.",
+      "amount": 144.51,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33113",
+      "date": "2025-12-05",
+      "description": "Sell Microsoft Corp.",
+      "amount": 18833.98,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33128",
+      "date": "2025-12-04",
+      "description": "Sell Apple Inc.",
+      "amount": 6754.28,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33157",
+      "date": "2025-12-03",
+      "description": "Buy Microsoft Corp.",
+      "amount": -20542.59,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33110",
+      "date": "2025-12-03",
+      "description": "Buy Apple Inc.",
+      "amount": -8237.98,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33144",
+      "date": "2025-12-01",
+      "description": "Cash deposit",
+      "amount": 32645.32,
+      "currency": "USD",
+      "type": "cash"
+    },
+    {
+      "id": "txn-33138",
+      "date": "2025-11-28",
+      "description": "Dividend Apple Inc.",
+      "amount": 823.06,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33118",
+      "date": "2025-11-27",
+      "description": "Sell Apple Inc.",
+      "amount": 14285.72,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33102",
+      "date": "2025-11-27",
+      "description": "Sell NVIDIA Corp.",
+      "amount": 14291.22,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33109",
+      "date": "2025-11-25",
+      "description": "Buy Microsoft Corp.",
+      "amount": -5280.65,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33181",
+      "date": "2025-11-23",
+      "description": "Interest payment",
+      "amount": 202.57,
+      "currency": "USD",
+      "type": "interest"
+    },
+    {
+      "id": "txn-33112",
+      "date": "2025-11-21",
+      "description": "Sell Apple Inc.",
+      "amount": 19473.39,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33101",
+      "date": "2025-11-21",
+      "description": "Dividend NVIDIA Corp.",
+      "amount": 1017.1,
+      "currency": "USD",
+      "type": "dividend"
+    },
+    {
+      "id": "txn-33103",
+      "date": "2025-11-20",
+      "description": "Buy Microsoft Corp.",
+      "amount": -17083.24,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33198",
+      "date": "2025-11-18",
+      "description": "Money market interest",
+      "amount": 66.03,
+      "currency": "USD",
+      "type": "interest"
+    },
+    {
+      "id": "txn-33177",
+      "date": "2025-11-17",
+      "description": "Buy Apple Inc.",
+      "amount": -15514.81,
+      "currency": "USD",
+      "type": "trade"
+    },
+    {
+      "id": "txn-33130",
+      "date": "2025-11-16",
+      "description": "Dividend Apple Inc.",
+      "amount": 617.29,
+      "currency": "USD",
+      "type": "dividend"
+    }
+  ],
+  "acc-004": [],
+  "acc-005": [
+    {
+      "id": "txn-5001",
+      "date": "2026-05-16",
+      "description": "Buy XACT Nordic Sustainability",
+      "amount": -22400,
+      "currency": "SEK",
+      "type": "trade"
+    },
+    {
+      "id": "txn-5002",
+      "date": "2026-05-11",
+      "description": "Cash deposit",
+      "amount": 100000,
+      "currency": "SEK",
+      "type": "cash"
+    }
+  ],
+  "acc-006": []
+}

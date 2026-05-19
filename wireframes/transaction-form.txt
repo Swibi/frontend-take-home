@@ -1,0 +1,70 @@
+Create transaction wireframe
+Suggested layout only — interpret freely.
+
+Desktop — modal over account details
++----------------------------------------------------------------------+
+| ... account details page dimmed behind ...                           |
+|                                                                      |
+|        +----------------------------------------------+              |
+|        |  Add transaction              [x]            |              |
+|        |  Growth Brokerage · USD                      |              |
+|        +----------------------------------------------+              |
+|        |                                              |              |
+|        |  Date                                        |              |
+|        |   [ 2026-05-19        ▾ ]                    |              |
+|        |                                              |              |
+|        |  Type                                        |              |
+|        |   [ Trade            ▾ ]                     |              |
+|        |     trade | dividend | fee | interest | cash |              |
+|        |                                              |              |
+|        |  Amount (USD)                                |              |
+|        |   [ -2,400.00              ]                 |              |
+|        |   Negative for outflows                      |              |
+|        |                                              |              |
+|        |  Description                                 |              |
+|        |   [ AAPL sell — 20 shares  ]                 |              |
+|        |                                              |              |
+|        +----------------------------------------------+              |
+|        |              [ Cancel ]   [ Add transaction ]|              |
+|        +----------------------------------------------+              |
++----------------------------------------------------------------------+
+
+Mobile — full-screen sheet
++------------------------+
+| [x]  Add transaction   |
+|  Growth Brokerage · USD|
++------------------------+
+| Date                   |
+|  [ 2026-05-19      ▾ ] |
+|                        |
+| Type                   |
+|  [ Trade           ▾ ] |
+|                        |
+| Amount (USD)           |
+|  [ -2,400.00         ] |
+|  Negative for outflows |
+|                        |
+| Description            |
+|  [ AAPL sell ...     ] |
+|                        |
++------------------------+
+|  [ Add transaction ]   |   <- primary action pinned to bottom
+|  [ Cancel ]            |
++------------------------+
+
+States
+- idle:        Add transaction enabled only when client validation passes
+- submitting:  button shows spinner, form disabled
+- field error: server validation surfaces under the offending field;
+               the user is brought to the first error
+| Amount (USD)           |
+|  [ -2,400.00         ] |
+|  ⚠ Amount required     |
+- success:     close dialog, show toast "Transaction added",
+               new row appears at the top of recent transactions
+               (optimistic or post-response — explain the choice)
+- failure:     non-field error banner at top of dialog with retry
+
+This is a suggestion, not a spec — feel free to reinterpret the layout,
+reorder sections, or skip parts that do not fit your approach. Be ready
+to explain the choices you make.

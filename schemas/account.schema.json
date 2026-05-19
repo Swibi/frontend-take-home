@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Account",
+  "type": "object",
+  "required": ["id", "name", "type", "currency", "balance", "status"],
+  "properties": {
+    "id": { "type": "string" },
+    "name": { "type": "string" },
+    "type": { "enum": ["Cash", "Investment"] },
+    "currency": { "type": "string", "minLength": 3, "maxLength": 3 },
+    "balance": { "type": "number" },
+    "changeToday": { "type": "number" },
+    "riskLevel": { "enum": ["Low", "Medium", "High"] },
+    "owner": { "type": "string" },
+    "status": { "enum": ["active", "restricted", "closed"] },
+    "openedAt": { "type": "string", "format": "date" }
+  }
+}

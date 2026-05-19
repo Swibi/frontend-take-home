@@ -1,0 +1,71 @@
+Account details wireframe
+Suggested layout only — interpret freely.
+
+Desktop (>= ~1024px)
++----------------------------------------------------------------------+
+| Logo   Dashboard   Accounts   Settings           [search] [user v]   |
++----------------------------------------------------------------------+
+| < Back to dashboard                                                  |
+|                                                                      |
+|  Growth Brokerage                            [+ Add transaction]     |
+|  USD · Opened 2019-03-12 · Account #...4821                          |
+|                                                                      |
+|  Value $612,300   1D +0.8%   YTD +12.4%   Cost basis $498,100        |
++----------------------------------------------------------------------+
+| Performance                          1M | 3M | YTD | 1Y | ALL        |
+|     ~~~~~~~~~~~~~~~~~~~ chart area ~~~~~~~~~~~~~~~~~~~~              |
++--------------------------------+-------------------------------------+
+| Holdings                       | Recent transactions                 |
+|  Symbol  Qty   Value    %      |  Date       Type     Amount  Desc   |
+|  AAPL    300   $48k    7.8%    |  2026-05-12 trade   -$2,400  ...    |
+|  MSFT    180   $73k   11.9%    |  2026-05-10 div     +$120    ...    |
+|  ...                           |  2026-05-08 fee      -$9     ...    |
+|                                |  ... (paginated / load more)        |
++--------------------------------+-------------------------------------+
+
+Tablet (~640-1024px)
+- Summary strip wraps; chart full width
+- Holdings and Transactions stack (holdings first)
+
+Mobile (< ~640px)
++------------------------+
+| <  Growth Brokerage    |
++------------------------+
+| Value $612,300         |
+| 1D +0.8%  YTD +12.4%   |
+| Cost basis $498,100    |
++------------------------+
+| [Holdings | Activity]  |   <- segmented control / tabs
++------------------------+
+| Performance [1M 3M Y]  |
+|   ~~~ chart ~~~        |
++------------------------+
+| Holdings               |
+| +--------------------+ |
+| | AAPL    300        | |
+| | $48k    7.8%       | |
+| +--------------------+ |
+| | MSFT    180        | |
+| | $73k    11.9%      | |
+| +--------------------+ |
++------------------------+
+| Recent transactions    |
+| 2026-05-12 trade       |
+|   -$2,400  AAPL sell   |
+| 2026-05-10 dividend    |
+|   +$120    MSFT        |
+| ...                    |
++------------------------+
+|   [+ Add transaction]  |   <- sticky or floating action button
++------------------------+
+
+States to consider
+- account not found: friendly 404 with link back to dashboard
+- holdings empty:    "No holdings yet"
+- transactions empty:"No transactions yet" with CTA to add first
+- loading:           skeleton header, table rows
+- error per section: independent retry, do not blank the whole page
+
+This is a suggestion, not a spec — feel free to reinterpret the layout,
+reorder sections, or skip parts that do not fit your approach. Be ready
+to explain the choices you make.

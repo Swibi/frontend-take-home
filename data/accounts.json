@@ -1,0 +1,74 @@
+[
+  {
+    "id": "acc-001",
+    "name": "Nordic Growth Fund",
+    "type": "Investment",
+    "currency": "SEK",
+    "balance": 1245600.45,
+    "changeToday": 0.84,
+    "riskLevel": "Medium",
+    "owner": "Erik Andersson",
+    "status": "active",
+    "openedAt": "2021-04-12"
+  },
+  {
+    "id": "acc-002",
+    "name": "Treasury Liquidity",
+    "type": "Cash",
+    "currency": "SEK",
+    "balance": 832000.00,
+    "changeToday": 0.02,
+    "riskLevel": "Low",
+    "owner": "Finance Team",
+    "status": "active",
+    "openedAt": "2020-11-02"
+  },
+  {
+    "id": "acc-003",
+    "name": "Global Equities Mandate",
+    "type": "Investment",
+    "currency": "USD",
+    "balance": 295430.12,
+    "changeToday": -1.23,
+    "riskLevel": "High",
+    "owner": "Maja Lind",
+    "status": "active",
+    "openedAt": "2022-06-20"
+  },
+  {
+    "id": "acc-004",
+    "name": "Client Reserve Account",
+    "type": "Cash",
+    "currency": "EUR",
+    "balance": 418900.73,
+    "changeToday": 0.15,
+    "riskLevel": "Low",
+    "owner": "Client Ops",
+    "status": "restricted",
+    "openedAt": "2019-09-14"
+  },
+  {
+    "id": "acc-005",
+    "name": "Sustainable Strategy",
+    "type": "Investment",
+    "currency": "SEK",
+    "balance": 967250.89,
+    "changeToday": 1.67,
+    "riskLevel": "Medium",
+    "owner": "Sara Holm",
+    "status": "active",
+    "openedAt": "2023-01-30"
+  },
+  {
+    "id": "acc-006",
+    "name": "Closed Legacy Portfolio",
+    "type": "Investment",
+    "currency": "SEK",
+    "balance": 0,
+    "changeToday": 0.00,
+    "riskLevel": "Medium",
+    "owner": "Archive",
+    "status": "closed",
+    "openedAt": "2017-03-01"
+  }
+]

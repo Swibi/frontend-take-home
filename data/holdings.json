@@ -1,0 +1,25 @@
+{
+  "acc-001": [
+    { "symbol": "VOLV-B", "name": "Volvo B", "quantity": 1200, "marketValue": 321600, "weight": 25.82 },
+    { "symbol": "ATCO-A", "name": "Atlas Copco A", "quantity": 1800, "marketValue": 298800, "weight": 23.99 },
+    { "symbol": "SEB-A", "name": "SEB A", "quantity": 2500, "marketValue": 352500, "weight": 28.30 },
+    { "symbol": "CASH-SEK", "name": "Cash SEK", "quantity": 272700.45, "marketValue": 272700.45, "weight": 21.89 }
+  ],
+  "acc-002": [
+    { "symbol": "CASH-SEK", "name": "Cash SEK", "quantity": 832000, "marketValue": 832000, "weight": 100 }
+  ],
+  "acc-003": [
+    { "symbol": "AAPL", "name": "Apple Inc.", "quantity": 480, "marketValue": 91200, "weight": 30.87 },
+    { "symbol": "MSFT", "name": "Microsoft Corp.", "quantity": 350, "marketValue": 140000, "weight": 47.39 },
+    { "symbol": "NVDA", "name": "NVIDIA Corp.", "quantity": 95, "marketValue": 64230, "weight": 21.74 }
+  ],
+  "acc-004": [
+    { "symbol": "CASH-EUR", "name": "Cash EUR", "quantity": 418900.73, "marketValue": 418900.73, "weight": 100 }
+  ],
+  "acc-005": [
+    { "symbol": "NIBE-B", "name": "Nibe B", "quantity": 4000, "marketValue": 284000, "weight": 29.36 },
+    { "symbol": "XACT-SUST", "name": "XACT Nordic Sustainability", "quantity": 2100, "marketValue": 382200, "weight": 39.51 },
+    { "symbol": "CASH-SEK", "name": "Cash SEK", "quantity": 301050.89, "marketValue": 301050.89, "weight": 31.13 }
+  ],
+  "acc-006": []
+}

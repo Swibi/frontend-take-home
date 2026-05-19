@@ -1,0 +1,67 @@
+Dashboard wireframe
+Suggested layout only — interpret freely.
+
+Desktop (>= ~1024px)
++----------------------------------------------------------------------+
+| Logo   Dashboard   Accounts   Settings           [search] [user v]   |
++----------------------------------------------------------------------+
+| Total value           |  Cash %         |  YTD return                |
+|   $1,248,500  +2.3%   |   8.1%          |   +9.1%                    |
++-----------------------+-----------------+----------------------------+
+| Performance           1M | 3M | YTD | 1Y  | Top holdings             |
+|                                            |  AAPL   $124k   +1.2%   |
+|     ~~~~~~~~~ chart area ~~~~~~~~~        |  MSFT    $98k   +0.4%   |
+|                                            |  NVDA    $71k   -0.8%   |
+|                                            |  ...    (top 5)         |
++--------------------------------------------+--------------------------+
+| Accounts                                              [+ New]        |
+|  Name            Type        Currency   Value      1D%     YTD%      |
+|  Growth          Brokerage   USD        $612,300   +0.8%   +12.4%    |
+|  Retirement      IRA         USD        $410,200   +0.2%   +6.1%     |
+|  Cash reserve    Savings     EUR        €98,000    0.0%    +1.0%     |
+|  ...                                                                  |
++----------------------------------------------------------------------+
+
+Tablet (~640-1024px)
+- KPI strip wraps to 2 columns
+- Performance chart full width; top holdings drops below it
+- Accounts table keeps key columns; less critical columns hide first
+
+Mobile (< ~640px)
++------------------------+
+| ☰  Portfolio    [user] |
++------------------------+
+| Total value            |
+|   $1,248,500  +2.3%    |
++------------------------+
+| YTD +9.1% | Cash 8.1%  |
++------------------------+
+| Performance  [1M 3M Y] |
+|   ~~~ chart ~~~        |
++------------------------+
+| Top holdings           |
+|  AAPL  $124k  +1.2%    |
+|  MSFT   $98k  +0.4%    |
+|  NVDA   $71k  -0.8%    |
+|  (see all >)           |
++------------------------+
+| Accounts       [+ New] |
+| +--------------------+ |
+| | Growth     USD     | |
+| | $612,300   +0.8%   | |
+| +--------------------+ |
+| | Retirement USD     | |
+| | $410,200   +0.2%   | |
+| +--------------------+ |
+| ...                    |
++------------------------+
+
+States to consider
+- loading: skeleton KPI tiles, shimmer rows in table, chart placeholder
+- empty:   "No accounts yet" with CTA
+- error:   inline retry on each section so one failure does not blank the page
+- slow:    keep last good data visible; show subtle refreshing indicator
+
+This is a suggestion, not a spec — feel free to reinterpret the layout,
+reorder sections, or skip parts that do not fit your approach. Be ready
+to explain the choices you make.

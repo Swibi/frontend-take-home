@@ -1,0 +1,61 @@
+Settings wireframe
+Suggested layout only — interpret freely.
+
+Desktop (>= ~1024px)
++----------------------------------------------------------------------+
+| Logo   Dashboard   Accounts   Settings           [search] [user v]   |
++----------------------------------------------------------------------+
+| Settings                                                             |
++------------------+---------------------------------------------------+
+| Appearance       |  Theme                                            |
+| Display          |   ( ) Light   ( ) Dark   (•) System               |
+| Preferences      |                                                   |
+|                  |  Density                                          |
+|                  |   ( ) Comfortable   (•) Compact                   |
+|                  |                                                   |
+|                  |  Layout                                           |
+|                  |   (•) Table   ( ) Cards                           |
++------------------+---------------------------------------------------+
+| (left nav stays  |  Preferred currency                               |
+|  in view, scroll |   [ USD v ]   (used for portfolio totals)         |
+|  content on the  |                                                   |
+|  right)          |  Account display                                  |
+|                  |   (•) Show by total value                         |
+|                  |   ( ) Show by name (A-Z)                          |
++------------------+---------------------------------------------------+
+
+Tablet / Mobile (< ~1024px)
++------------------------+
+| <  Settings            |
++------------------------+
+| Appearance             |
+|  Theme                 |
+|   ( ) Light            |
+|   ( ) Dark             |
+|   (•) System           |
+|                        |
+|  Density               |
+|   ( ) Comfortable      |
+|   (•) Compact          |
++------------------------+
+| Display                |
+|  Layout                |
+|   (•) Table  ( ) Cards |
++------------------------+
+| Preferences            |
+|  Preferred currency    |
+|   [ USD v ]            |
+|                        |
+|  Account display       |
+|   (•) Total value      |
+|   ( ) Name (A-Z)       |
++------------------------+
+
+Notes
+- changes can apply immediately (preferred) or via a Save button — explain the choice
+- persistence (localStorage / server) is optional; document the approach if used
+- theme = system should follow prefers-color-scheme live
+
+This is a suggestion, not a spec — feel free to reinterpret the layout,
+reorder sections, or skip parts that do not fit your approach. Be ready
+to explain the choices you make.
